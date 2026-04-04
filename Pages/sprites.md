@@ -1,7 +1,7 @@
 # Sprites Gallery
 <table>
   <tr><th>Icon</th><th>Name</th><th>Icon</th><th>Name</th></tr>
-  <tr><td bgcolor="#161b22"><img src="../Images/cell1.png" width="40"></td><td>cell1</td><td bgcolor="#161b22"><img src="../Images/cell2.png" width="40"></td><td>cell2</td></tr>
+  <tr><td bgcolor="#161b22"><img src="cell1.png" width="40"></td><td>cell1</td><td bgcolor="#161b22"><img src="../Images/cell2.png" width="40"></td><td>cell2</td></tr>
   <tr><td bgcolor="#161b22"><img src="../Images/cell3.png" width="40"></td><td>cell3</td><td bgcolor="#161b22"><img src="../Images/icon_battery.png" width="40"></td><td>icon_battery</td></tr>
   <tr><td bgcolor="#161b22"><img src="../Images/icon_brain.png" width="40"></td><td>icon_brain</td><td bgcolor="#161b22"><img src="../Images/icon_drone.png" width="40"></td><td>icon_drone</td></tr>
   <tr><td bgcolor="#161b22"><img src="../Images/icon_engine.png" width="40"></td><td>icon_engine</td><td bgcolor="#161b22"><img src="../Images/icon_exit.png" width="40"></td><td>icon_exit</td></tr>
