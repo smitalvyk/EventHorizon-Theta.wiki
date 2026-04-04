@@ -7,5 +7,4 @@ Welcome to the official documentation for the **Event Horizon Theta** project. T
 ## 📚 Documentation Sections
 *   **[Cell Visualization & Logic (119)](119_CellSettings)**
 *   **[Custom Components Categories (120)](120_CustomCategorySettings)**
-*   **[Sprites Gallery](sprites)**
 ---
