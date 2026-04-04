@@ -2,7 +2,7 @@
 ---
 ## Custom Cell Visualization Settings (`CellSettings.json`)
 This file controls how certain symbols (cells) are used. These are visual settings for slots, which are specified in the `Layout` parameters for ships and the `CellType` parameters for modules.
-### 1.1 JSON Structure
+### JSON Structure
 The configuration file must be an array of `Cells` objects, where each object corresponds to the `CellData` schema.
 ```json
 {
